@@ -1,0 +1,24 @@
+cat > .gitignore <<'EOF'
+# .NET / MAUI
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# VS / VSCode
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+*.keystore
+*.jks
+
+# Rider
+.idea/
+EOF

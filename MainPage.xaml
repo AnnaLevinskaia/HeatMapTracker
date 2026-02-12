@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:maps="clr-namespace:Microsoft.Maui.Controls.Maps;assembly=Microsoft.Maui.Controls.Maps"
+             x:Class="HeatMapTracker.MainPage"
+             Title="MainView">
+
+    <Grid RowDefinitions="Auto,*" Padding="10">
+        <HorizontalStackLayout Spacing="10">
+            <Button x:Name="StartStopBtn" Text="Start" Clicked="OnStartStop"/>
+            <Button Text="Refresh" Clicked="OnRefresh"/>
+            <Button Text="Clear" Clicked="OnClear"/>
+        </HorizontalStackLayout>
+
+        <maps:Map x:Name="Map"
+                  Grid.Row="1"
+                  IsShowingUser="True"
+                  MapType="Street"/>
+    </Grid>
+</ContentPage>
